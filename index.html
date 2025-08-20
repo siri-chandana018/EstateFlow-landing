@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EstateFlow – Hyderabad Real Estate WhatsApp Automation</title>
+  <meta name="description" content="Turn more property inquiries into booked site visits with EstateFlow – a WhatsApp auto-reply system for Hyderabad real estate agents." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand: #22c55e; }
+    html, body { scroll-behavior: smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    .chat { max-width: 520px; margin: 0 auto; }
+    .bubble { border-radius: 16px; padding: 12px 14px; box-shadow: 0 1px 0 rgba(0,0,0,0.05); }
+    .bot { background: #ffffff; border: 1px solid #e5e7eb; }
+    .user { background: #e7fbe9; }
+    .fab { position: fixed; right: 16px; bottom: 16px; z-index: 40; }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <!-- Mobile sticky CTA -->
+  <div class="fixed bottom-0 left-0 right-0 z-30 bg-white/80 backdrop-blur border-t border-gray-200 md:hidden">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="text-sm"><span class="font-semibold">Ready to see the demo?</span><br><span class="text-gray-600">Tap to message on WhatsApp</span></div>
+      <a href="https://wa.me/917794895776?text=Hi%20I%20want%20to%20see%20the%20demo" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-emerald-500 text-white font-semibold shadow hover:bg-emerald-600 active:scale-[.99]">
+        Message WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(16,185,129,0.12),transparent_40%),radial-gradient(ellipse_at_bottom_left,rgba(16,185,129,0.12),transparent_40%)] pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 pt-20 pb-24 md:pb-28">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 mb-4">EstateFlow • Hyderabad</div>
+          <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Turn Property Inquiries into <span class="text-emerald-600">Site Visits</span> — Without Manual Follow-up.</h1>
+          <p class="mt-4 text-lg text-gray-700">EstateFlow helps Hyderabad real estate agents close more deals with a WhatsApp auto-reply system that filters only serious buyers.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#demo" class="px-5 py-3 rounded-xl bg-gray-900 text-white font-semibold hover:bg-black">See How It Works</a>
+            <a href="https://wa.me/917794895776?text=Hi%20I%20want%20to%20see%20the%20demo" class="px-5 py-3 rounded-xl bg-emerald-500 text-white font-semibold hover:bg-emerald-600">Message on WhatsApp</a>
+          </div>
+          <p class="mt-3 text-sm text-gray-500">One property deal covers the cost of EstateFlow.</p>
+        </div>
+        <div class="md:pl-8">
+          <!-- Chat Mock -->
+          <div id="demo" class="chat bg-gray-50/80 border border-gray-200 rounded-2xl p-4">
+            <div class="flex items-center gap-2 mb-3 text-xs text-gray-500">
+              <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>EstateFlow Demo</span>
+            </div>
+            <div class="space-y-3">
+              <div class="bubble bot"><p class="text-sm leading-relaxed"><span class="font-semibold">Bot</span><br/>Hi! 👋 Tell me what you’re looking for (1/3):<br/>• Location • BHK • Budget</p></div>
+              <div class="bubble user ml-auto"><p class="text-sm leading-relaxed"><span class="font-semibold">Customer</span><br/>2BHK near Madhapur — Budget 60L</p></div>
+              <div class="bubble bot"><p class="text-sm leading-relaxed"><span class="font-semibold">Bot</span><br/>Great. I’ll share matching properties and notify the agent now ✅</p></div>
+              <div class="bubble bot"><p class="text-sm leading-relaxed"><span class="font-semibold">Bot → Agent</span><br/>Qualified lead: 2BHK • Madhapur • 60L • <a class="underline" href="#">View contact</a></p></div>
+            </div>
+          </div>
+          <p class="mt-3 text-xs text-gray-500 text-center">Illustration of the automated WhatsApp conversation with EstateFlow.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Problem -->
+  <section class="py-14 md:py-20 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-8 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">The Problem</h2>
+          <ul class="mt-4 space-y-3 text-gray-700 list-disc pl-5">
+            <li>Hours lost talking to people who aren’t serious.</li>
+            <li>Unrealistic budgets waste time and energy.</li>
+            <li>Night-time inquiries go cold by morning.</li>
+            <li>Real buyers slip away to faster agents.</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">The EstateFlow Solution</h2>
+          <ul class="mt-4 space-y-3 text-gray-700 list-disc pl-5">
+            <li>Instant WhatsApp replies for every inquiry.</li>
+            <li>Smart questions (budget, location, BHK) filter time-wasters.</li>
+            <li>Only qualified leads forwarded to you or your team.</li>
+            <li>You focus on site visits and closing deals.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="py-14 md:py-20 bg-gray-50 border-y border-gray-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="md:max-w-3xl mx-auto text-center">
+        <h2 class="text-2xl md:text-3xl font-bold">EstateFlow Pilot Setup</h2>
+        <p class="mt-3 text-gray-700">Start with a simple pilot to see results in real life. One deal usually covers the entire cost.</p>
+      </div>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-2xl border border-gray-200 bg-white">
+          <h3 class="font-bold text-lg">One-Time Setup</h3>
+          <p class="mt-1 text-sm text-gray-600">Delivery in 2–3 days</p>
+          <ul class="mt-4 space-y-2 text-gray-700 list-disc pl-5">
+            <li>WhatsApp auto-reply workflow</li>
+            <li>Lead qualification logic</li>
+            <li>Forwarding to your number/CRM</li>
+            <li>Basic branding & copy</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-3xl font-extrabold">₹10,000–₹15,000</div>
+              <div class="text-xs text-gray-500">one time</div>
+            </div>
+            <a href="https://wa.me/917794895776?text=Interested%20in%20pilot%20setup" class="px-4 py-2 rounded-xl bg-emerald-500 text-white font-semibold hover:bg-emerald-600">Start Pilot</a>
+          </div>
+        </div>
+        <div class="p-6 rounded-2xl border border-gray-200 bg-white">
+          <h3 class="font-bold text-lg">Monthly Care (Optional)</h3>
+          <p class="mt-1 text-sm text-gray-600">For ongoing improvements</p>
+          <ul class="mt-4 space-y-2 text-gray-700 list-disc pl-5">
+            <li>Hosting & monitoring</li>
+            <li>Minor updates & tweaks</li>
+            <li>Priority support</li>
+            <li>Performance reports</li>
+          </ul>
+          <div class="mt-5 flex items-end justify-between">
+            <div>
+              <div class="text-3xl font-extrabold">₹5,000–₹10,000</div>
+              <div class="text-xs text-gray-500">per month</div>
+            </div>
+            <a href="https://wa.me/917794895776?text=Tell%20me%20about%20monthly%20care" class="px-4 py-2 rounded-xl bg-gray-900 text-white font-semibold hover:bg-black">Ask About Care</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-14 md:py-20 border-t border-gray-200 bg-white">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold">Don’t lose buyers to slow follow-ups.</h2>
+      <p class="mt-3 text-gray-700">See the demo on WhatsApp now. If you like it, start a quick pilot. One deal typically covers the cost.</p>
+      <div class="mt-6">
+        <a href="https://wa.me/917794895776?text=Hi%20I%20want%20to%20see%20the%20demo" class="px-6 py-3 rounded-2xl bg-emerald-500 text-white font-semibold hover:bg-emerald-600">Message on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp FAB -->
+  <a class="fab inline-flex items-center justify-center w-14 h-14 rounded-full shadow-lg bg-emerald-500 hover:bg-emerald-600" aria-label="WhatsApp" href="https://wa.me/917794895776?text=Hi%20I%20want%20to%20see%20the%20demo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" class="w-7 h-7"><path d="M21 12a9 9 0 0 1-12.13 8.53L3 21l.47-5.87A9 9 0 1 1 21 12Z"/><path d="M16.5 14.5s-1 1-2.5.5-3-2-3.5-3.5.5-2.5.5-2.5"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-10 text-center text-sm text-gray-500">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-center gap-2">
+        <span>© <span id="year"></span> EstateFlow • Hyderabad</span>
+      </div>
+      <div class="mt-2">Built for real estate agents who want more site visits with less effort.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
